@@ -17,7 +17,7 @@ jobs:
     name: Arduino Mega — Navigation
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Compile navigation sketch
         uses: arduino/compile-sketches@v1
@@ -33,7 +33,7 @@ jobs:
     name: ESP8266 — Telemetry
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Compile telemetry sketch
         uses: arduino/compile-sketches@v1
