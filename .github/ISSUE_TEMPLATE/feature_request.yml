@@ -1,0 +1,57 @@
+name: 💡 Improvement or Idea
+description: Suggest an enhancement, a new errata entry, or a documentation fix
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Please note this repository is the **archived record of a completed academic project** — the as-submitted firmware is deliberately preserved bug-for-bug.
+
+        Improvements are best landed as a separate, clearly-labelled variant or as errata/documentation, rather than as in-place "fixes" to the submitted sketches. See [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of contribution is this?
+      options:
+        - New errata entry (a bug or inconsistency not yet documented)
+        - Documentation improvement
+        - Hardware note (sourcing, substitution, gotcha)
+        - Reproduction report (I built it — here's what differed)
+        - Improved firmware variant
+        - Tooling / CI
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What are you proposing?
+      validations:
+        required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why does it matter?
+      description: What problem does it solve, or what does it make possible?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: |
+        For a proposed errata entry, this is the important part — what shows the defect is real?
+        Cite the code, the report section, a figure, or observed behaviour.
+
+  - type: checkboxes
+    id: preserve
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand the as-submitted sketches are preserved verbatim, and that fixes belong in a separate variant or in the errata
+          required: true

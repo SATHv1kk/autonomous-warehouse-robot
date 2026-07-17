@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: Design and Development of Warehouse Robot
+message: >-
+  If you use this software or reference this work, please cite it
+  using the metadata from this file.
+type: software
+authors:
+  - given-names: Sathvik
+    family-names: Koti
+    affiliation: Hindustan Institute of Technology and Science
+abstract: >-
+  A low-cost autonomous warehouse delivery robot. Destinations are
+  selected with 13.56 MHz RFID tags, three HC-SR04 ultrasonic sensors
+  provide obstacle avoidance, a u-blox NEO-6M module reports position,
+  and a force sensor under the payload bay detects package removal —
+  raising a buzzer and flagging theft on a web dashboard served
+  directly from an on-board ESP8266. Built on an Arduino Mega 2560
+  with an L298N driver and four 400 RPM DC motors, the platform
+  carries a payload of up to 10 kg.
+keywords:
+  - autonomous navigation
+  - warehouse robot
+  - IoT
+  - navigation system
+  - obstacle avoidance robot
+  - GPS robot
+  - RFID
+  - Arduino
+  - ESP8266
+  - mechatronics
+license: GPL-3.0-or-later
+version: 1.0.0
+date-released: '2023-05-15'
+repository-code: 'https://github.com/SATHv1kk/autonomous-warehouse-robot'
+references:
+  - type: report
+    title: Design and Development of Warehouse Robot
+    abbreviation: MHB4448 Project Report
+    authors:
+      - given-names: Sathvik
+        family-names: Koti
+    institution:
+      name: Hindustan Institute of Technology and Science
+      address: Padur
+      city: Chennai
+      post-code: '603103'
+      country: IN
+    department: Department of Mechatronics Engineering
+    year: 2023
+    month: 5
+    notes: >-
+      Submitted in partial fulfillment for the award of the degree of
+      Bachelor of Technology in Mechatronics, under the guidance of
+      Dr. S. Janakiraman.

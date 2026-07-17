@@ -1,0 +1,49 @@
+name: Build Firmware
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'firmware/**'
+      - '.github/workflows/build.yml'
+  pull_request:
+    paths:
+      - 'firmware/**'
+      - '.github/workflows/build.yml'
+  workflow_dispatch:
+
+jobs:
+  arduino-mega:
+    name: Arduino Mega — Navigation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile navigation sketch
+        uses: arduino/compile-sketches@v1
+        with:
+          fqbn: arduino:avr:mega
+          libraries: |
+            - name: MFRC522
+          sketch-paths: |
+            - firmware/arduino_mega_navigation
+          enable-warnings-report: true
+
+  esp8266:
+    name: ESP8266 — Telemetry
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile telemetry sketch
+        uses: arduino/compile-sketches@v1
+        with:
+          fqbn: esp8266:esp8266:nodemcuv2
+          platforms: |
+            - name: esp8266:esp8266
+              source-url: https://arduino.esp8266.com/stable/package_esp8266com_index.json
+          libraries: |
+            - name: TinyGPSPlus
+          sketch-paths: |
+            - firmware/esp8266_telemetry
+          enable-warnings-report: true

@@ -1,0 +1,90 @@
+name: 🐛 Bug Report
+description: Something doesn't work as documented
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a report.
+
+        **Please check [`docs/errata.md`](../blob/main/docs/errata.md) first.** The firmware here reproduces the submitted sketches verbatim, and twelve known defects are already catalogued there — including the theft alarm firing unconditionally. If your issue is listed, it's known and intentional; comment on the existing entry instead.
+
+  - type: checkboxes
+    id: checked-errata
+    attributes:
+      label: Pre-flight
+      options:
+        - label: I have read [`docs/errata.md`](../blob/main/docs/errata.md) and this is not an already-documented issue
+          required: true
+        - label: I have searched existing issues for a duplicate
+          required: true
+
+  - type: dropdown
+    id: circuit
+    attributes:
+      label: Which circuit?
+      options:
+        - Circuit 1 — Arduino Mega (navigation)
+        - Circuit 2 — ESP8266 (telemetry/dashboard)
+        - Both
+        - Documentation only
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you observe, and what did you expect instead?
+      placeholder: |
+        Expected: the robot stops and waits while an obstacle is in front of it
+        Actual:   it stops for about half a second, then drives on
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Flash arduino_mega_navigation to a Mega 2560
+        2. Present the tag with UID 63 64 5F A0
+        3. Place an object ~10 cm in front of the centre sensor
+        4. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: serial
+    attributes:
+      label: Serial output
+      description: Paste the relevant Serial Monitor output. Mega runs at 9600 baud, ESP8266 at 115200.
+      render: text
+
+  - type: input
+    id: board
+    attributes:
+      label: Board
+      placeholder: Arduino Mega 2560 R3 / NodeMCU 1.0 (ESP-12E)
+    validations:
+      required: true
+
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware differences
+      description: Anything different from the [bill of materials](../blob/main/hardware/bill-of-materials.md)? Substituted parts, different motors, separate power rails?
+
+  - type: input
+    id: ide
+    attributes:
+      label: Arduino IDE / core version
+      placeholder: "IDE 2.3.2, esp8266 core 3.1.2"
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Photos of the wiring are especially useful for hardware issues.

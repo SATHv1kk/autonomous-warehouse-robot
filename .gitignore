@@ -1,0 +1,50 @@
+# ---- Secrets ----
+# Keep Wi-Fi credentials and any other secrets out of the repository.
+secrets.h
+arduino_secrets.h
+*.local
+
+# ---- Arduino / PlatformIO build output ----
+build/
+.build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.lst
+*.map
+*.o
+*.d
+*.a
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ---- Arduino IDE ----
+*.ino.cpp
+.vscode/
+!.vscode/extensions.json
+.theia/
+
+# ---- Editors ----
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ---- OS ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.bak

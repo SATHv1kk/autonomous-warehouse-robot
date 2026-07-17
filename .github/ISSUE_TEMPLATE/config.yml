@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Known bugs & report inconsistencies
+    url: https://github.com/SATHv1kk/autonomous-warehouse-robot/blob/main/docs/errata.md
+    about: Twelve defects are already documented, with evidence and suggested fixes. Please check here first.
+  - name: 🔌 Wiring & pinout reference
+    url: https://github.com/SATHv1kk/autonomous-warehouse-robot/blob/main/hardware/pinout.md
+    about: Complete pin map for both circuits, cross-checked against the report.
+  - name: 📚 Project documentation
+    url: https://github.com/SATHv1kk/autonomous-warehouse-robot/tree/main/docs
+    about: The full report, chapter by chapter.

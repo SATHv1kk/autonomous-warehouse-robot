@@ -1,0 +1,24 @@
+# Normalise line endings
+* text=auto eol=lf
+
+# Source
+*.ino  text diff=cpp
+*.c    text diff=cpp
+*.cpp  text diff=cpp
+*.h    text diff=cpp
+*.md   text diff=markdown
+*.yml  text
+*.yaml text
+*.cff  text
+
+# Binary — never diff or normalise
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.pdf  binary
+*.hex  binary
+*.bin  binary
+
+# Keep docs/figures out of language stats; mark generated
+docs/figures/* linguist-documentation
