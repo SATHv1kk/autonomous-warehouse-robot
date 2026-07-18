@@ -6,7 +6,6 @@ message: >-
 type: software
 authors:
   - given-names: Sathvik
-    family-names: Koti
     affiliation: Hindustan Institute of Technology and Science
 abstract: >-
   A low-cost autonomous warehouse delivery robot. Destinations are
@@ -38,7 +37,6 @@ references:
     abbreviation: MHB4448 Project Report
     authors:
       - given-names: Sathvik
-        family-names: Koti
     institution:
       name: Hindustan Institute of Technology and Science
       address: Padur

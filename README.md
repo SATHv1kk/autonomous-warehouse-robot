@@ -487,7 +487,7 @@ If you reference this work, please cite it — machine-readable metadata is in [
 ```bibtex
 @mastersthesis{koti2023warehouserobot,
   title        = {Design and Development of Warehouse Robot},
-  author       = {Koti, Sathvik},
+  author       = {Sathvik},
   school       = {Hindustan Institute of Technology and Science},
   address      = {Padur, Chennai 603 103, India},
   type         = {B.Tech. Project Report (MHB4448)},
@@ -501,13 +501,13 @@ If you reference this work, please cite it — machine-readable metadata is in [
 
 ## 🙏 Acknowledgements
 
-Carried out in the **Department of Mechatronics Engineering, Hindustan Institute of Technology and Science**, Padur, under the guidance of **Dr. S. Janakiraman** (Assistant Professor), with thanks to **Dr. RM. Kuppan Chetty** (Associate Professor and Head of Department) and **Dr. S. N. Sridhara** (Vice Chancellor) for their support and for the facilities that made this work possible.
+Carried out in the **Department of Mechatronics Engineering, Hindustan Institute of Technology and Science**, Padur, under the guidance of **Dr. S. Janakiraman** (Assistant Professor).
 
 ---
 
 ## 📄 License
 
-Copyright © 2023 Sathvik Koti.
+Copyright © 2023 Sathvik.
 
 This program is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License** as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
