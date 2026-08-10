@@ -79,7 +79,7 @@ If any obstacle is detected by an ultrasonic sensor the robot **stops and waits 
 *Fig. 5.3 — Sample prototype*
 </div>
 
-> ⚠️ The implemented `pause()` does not actually wait for the obstacle to clear — it stops momentarily and resumes. See [E-03 in the errata](errata.md#-e-03--obstacle-handling-does-not-actually-wait).
+> ⚠️ Heads up — my `pause()` doesn't actually wait for the obstacle to clear, it just stops for a moment and carries on. See [E-03 in the errata](errata.md#-e-03--obstacle-handling-does-not-actually-wait).
 
 ---
 
@@ -129,7 +129,7 @@ The **trig and echo pins** of the three ultrasonic sensors are connected to the 
 
 For the **L298N motor driver**: IN1 is connected to pin **7**, IN2 to **6**, IN3 to **5** and IN4 to **4**. The L298N has a direct power supply of 12 V and it powers the Arduino board and ultrasonic sensors with 5 V DC.
 
-> ⚠️ The report describes pins 4–7 as "analog pins" — they are digital pins. See [E-11 in the errata](errata.md#-e-11--analog-pins-used-to-describe-digital-pins).
+> ⚠️ I called pins 4–7 "analog pins" above — they're actually digital pins, just a wording slip on my part. See [E-11 in the errata](errata.md#-e-11--analog-pins-used-to-describe-digital-pins).
 
 #### Here is how the circuit works
 
@@ -156,7 +156,7 @@ The **GPS module** RX and TX pins are connected to **D1** and **D2** of the ESP8
 3. When the GPS module connects to satellites it sends **longitude and latitude** data to the ESP8266, which updates the webserver. That data is refreshed **every 5 seconds** so it is monitored continuously.
 4. The force sensor connected to A0 sends input data ranging from **0 to 1024**. On receiving it, the value is **divided by 102.4** so that the weight is converted into kilograms. If the force sensor value is **less than 8 kg**, the buzzer is alarmed and a pop-up is shown on the website.
 
-> ⚠️ Two firmware/report mismatches live in this section. The refresh is **10 s** in code, not 5 s ([E-05](errata.md#-e-05--dashboard-refresh-interval-mismatch-5-s-vs-10-s)), and the threshold is coded as `<= 800` against a post-scaling 0–10 value rather than `< 8` kg — meaning the alarm always fires ([E-01](errata.md#-e-01--the-theft-alarm-always-fires)).
+> ⚠️ Two things above don't quite match what I actually shipped: the refresh is 10 s in code, not 5 s ([E-05](errata.md#-e-05--dashboard-refresh-interval-mismatch-5-s-vs-10-s)), and the threshold is coded as `<= 800` against a post-scaling 0–10 value rather than `< 8` kg — which means the alarm always fires ([E-01](errata.md#-e-01--the-theft-alarm-always-fires)).
 
 #### Example of pop-up alert
 
@@ -174,7 +174,7 @@ The **GPS module** RX and TX pins are connected to **D1** and **D2** of the ESP8
 *Fig. 5.5.4 — Example of website*
 </div>
 
-> ⚠️ This figure is captioned in the report as "working normally without alert", but the screenshot itself reads **`Status : Stolen`**. This is direct visual evidence of [E-01](errata.md#-e-01--the-theft-alarm-always-fires).
+> ⚠️ I captioned this figure "working normally without alert" in the report, but the screenshot itself actually reads `Status : Stolen` — direct evidence of [E-01](errata.md#-e-01--the-theft-alarm-always-fires), which I only noticed looking back at this later.
 
 This is how the ESP8266 works by enabling **location tracking and theft detection**.
 

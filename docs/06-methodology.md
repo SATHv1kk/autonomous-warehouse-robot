@@ -126,7 +126,7 @@ This reproduces the report's flowchart (p. 29) box-for-box, in the original's ow
 | 10 | Continue moving towards destination |
 | 11 | Reaches destination |
 
-> ⚠️ Steps 4 and 5 are transposed in the original — a robot cannot arrive before determining where to go, and the firmware does the reverse. See [E-06 in the errata](errata.md#-e-06--flowchart-transposition-arrive-precedes-determine).
+> ⚠️ I think I swapped steps 4 and 5 by mistake in the original — a robot can't arrive before it's determined where to go, and the firmware does it the other way around. See [E-06 in the errata](errata.md#-e-06--flowchart-transposition-arrive-precedes-determine).
 
 ### Telemetry flow (right column)
 

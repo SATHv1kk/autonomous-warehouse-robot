@@ -453,7 +453,9 @@ Every chapter of the report is reproduced as a navigable document:
 
 ## ⚠️ Known Issues & Errata
 
-This repository preserves the firmware **exactly as submitted** — defects included. Rather than quietly patch them, every known issue is documented in **[`docs/errata.md`](docs/errata.md)** with its evidence and a suggested fix.
+I kept the firmware here exactly as I submitted it, defects included. Rather than quietly patch
+them up, I wrote every issue I found down in **[`docs/errata.md`](docs/errata.md)**, with the
+evidence and a fix for each.
 
 The headline ones:
 

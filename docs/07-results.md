@@ -31,7 +31,7 @@ The dashboard served directly from the ESP8266, showing package status, live wei
 
 The GPS fix resolves to the project's own campus, confirming end-to-end operation of the satellite → TinyGPS++ → webserver → map chain.
 
-> ⚠️ `Status: Stolen` with `Package Weight: 0` here is the always-fire bug, not a genuine theft event. See [E-01](errata.md#-e-01--the-theft-alarm-always-fires).
+> ⚠️ That `Status: Stolen` with `Package Weight: 0` is the always-fire bug, not an actual theft. See [E-01](errata.md#-e-01--the-theft-alarm-always-fires).
 
 ---
 
